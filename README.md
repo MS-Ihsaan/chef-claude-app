@@ -2,6 +2,9 @@
 
 An intelligent AI-powered recipe generator that creates personalized recipes based on the ingredients you have on hand. Simply input your available ingredients, and the app generates creative recipe suggestions using advanced AI models.
 
+## Live Demo
+https://chef-claude-app-wine.vercel.app/
+
 ## 🌟 Features
 
 - **AI Recipe Generation**: Generates custom recipes using Hugging Face's Qwen2.5 AI model
