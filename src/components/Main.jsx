@@ -7,7 +7,7 @@ import ClaudeRecipe from "./ClaudeRecipe"
 
 export default function Main() {
 
-    const [ingredients, setIngredients] = React.useState(["Chicken", "All needed spices", "Corn", "Rice", "Meat", "Oregano"])
+    const [ingredients, setIngredients] = React.useState([])
     
     const [recipe, setRecipe] = React.useState("")
 
